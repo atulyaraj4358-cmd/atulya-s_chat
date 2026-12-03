@@ -1,5 +1,7 @@
 # Atulya's Chat — liquid-glass realtime chat (GitHub Pages + Supabase)
 
+That's Link:- https://atulyaraj4358-cmd.github.io/atulya-s_chat/
+
 ## 5-step setup
 1. **Supabase project:** create one at supabase.com → *Project Settings → API*; copy the **Project URL** and the **anon public** key.
 2. **Database:** open *SQL Editor*, paste all of `schema.sql`, click *Run*.
